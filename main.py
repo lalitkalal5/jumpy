@@ -62,11 +62,9 @@ class Player():
         if key[pygame.K_LEFT]:
             dx = -10
             self.flip = True
-            print(self.rect.left,"kety")
         if key[pygame.K_RIGHT]:
             dx = 10
             self.flip = False
-            print(self.rect.left,"keys")
         
         if key[pygame.K_UP]:
             dy -=10
@@ -78,11 +76,9 @@ class Player():
         # ensure player doesnt go off the window
         if self.rect.left + dx < g_rect.left:
             dx = g_rect.left - self.rect.left
-            print(dx)
         
         if self.rect.right + dx > g_rect.right:
             dx = g_rect.right - self.rect.right 
-            print(dx)
 
         # update ract position
         self.rect.x += dx
